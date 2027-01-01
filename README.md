@@ -298,6 +298,23 @@ Available variables:
 
 Try online search for "how to self-host static sites" as there are many ways to do it.
 
+### Docker Compose
+
+Build and run Phanpy with Docker Compose (serves the built static app with unprivileged Nginx on port `8080` by default):
+
+```bash
+cp .env.example .env.docker
+# Edit .env.docker with your settings (optional)
+docker compose --env-file .env.docker up -d --build
+```
+
+Because `.env` is tracked in git, using `.env.docker` avoids modifying a tracked file. You can also run `docker compose up -d --build` directly to use the default configuration.
+
+> [!IMPORTANT]
+> - All `PHANPY_*` variables are **build-time** options embedded into the static bundle by Vite. Re-run `docker compose --env-file .env.docker up -d --build` after changing them.
+> - Use HTTPS in production (for example, behind a reverse proxy such as Caddy, Nginx, or Traefik) so Mastodon OAuth redirects and PWA/service worker features work properly.
+> - To update, pull the latest changes and re-run `docker compose --env-file .env.docker up -d --build`.
+
 #### Lingva-translate or lingva-api hosting
 
 ⚠️ **DEPRECATED**. See documentation for [lingva-translate](https://github.com/thedaviddelta/lingva-translate) or [lingva-api](https://github.com/cheeaun/lingva-api).

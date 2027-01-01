@@ -1,0 +1,67 @@
+# Version control and CI
+.git
+.github
+.gitignore
+.gitattributes
+
+# Dependencies and build output
+node_modules
+dist
+dist-ssr
+*.local
+
+# Environment overrides (keep committed .env and .env.production)
+.env.dev
+.env.docker
+.env.example
+.env.*.local
+
+# Docker files
+Dockerfile
+docker-compose.yml
+docker-compose.*.yml
+compose.yml
+compose.yaml
+.dockerignore
+docker/*
+!docker/nginx.conf
+
+# Logs, editors, and OS metadata
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.vscode
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Tests and reports
+tests
+playwright.config.js
+test-results
+playwright-report
+blob-report
+playwright
+mock-screenshots
+sonda-report.html
+.sonda
+
+# Non-build documentation and assets
+README.md
+CHANGELOG.md
+COMMUNITY_DEPLOYMENTS.md
+PRIVACY.MD
+SECURITY.md
+readme-assets
+design
+phanpy-dist.zip
+phanpy-dist.tar.gz
+wrangler.jsonc
+crowdin.yml
