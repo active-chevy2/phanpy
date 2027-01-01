@@ -25,6 +25,7 @@ dist-ssr
 
 # Custom
 .env.dev
+.env.docker
 phanpy-dist.zip
 phanpy-dist.tar.gz
 sonda-report.html
